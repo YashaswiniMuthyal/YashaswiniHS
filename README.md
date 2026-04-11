@@ -66,7 +66,7 @@ Open To    : DevOps Engineer | AWS Engineer | Cloud Engineer | SRE
 ![YAML](https://img.shields.io/badge/YAML-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515)
 ![HCL](https://img.shields.io/badge/HCL-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
 
-> 🔨 Actively building DevOps projects — check my pinned repos below!
+🔨 Actively building DevOps projects — check my pinned repos below!
 
 </div>
 
@@ -74,7 +74,6 @@ Open To    : DevOps Engineer | AWS Engineer | Cloud Engineer | SRE
 
 <div align="center">
 
----
 
 ### 🤝 Connect With Me
 
